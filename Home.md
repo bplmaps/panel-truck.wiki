@@ -112,10 +112,11 @@ A screenplay is a JSON file. You can host it anywhere, or generate it dynamicall
 
 See [this Gist](https://gist.githubusercontent.com/garrettdashnelson/725fa9dd3ff1987458fda4d8183236e7/raw/c36da07c2970f0a0bcbd2d58b4df96930a81098a/paneltruck-0.2-screenplay.json) for the screenplay used to create the example panel-truck presentation from the first section of this document.
 
+---
 
 ## License
 
-Panel-truck is released on the MIT License. You can find the source code on [GitHub](https://github.com/bplmaps/panel-truck). If you use it in a project and find it useful, you might:
+Panel-truck is released on the [MIT License](https://opensource.org/license/mit). You can find the source code on [GitHub](https://github.com/bplmaps/panel-truck). If you use it in a project and find it useful, you might:
 
 - Let us know where you are using the project by sending us a note at <info@leventhalmap.org>
 - Tag us on social media @bplmaps
